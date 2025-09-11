@@ -7,72 +7,39 @@ banner_link:
 big_banner: false
 is_video: false
 updated_by: 920a4be9-d845-49a6-a68b-ad5ed2b782b8
-updated_at: 1757171612
+updated_at: 1757500921
 components:
   -
-    id: mf8e3shm
+    id: mfdumtqx
     buttons:
       -
-        id: mf8e3tzg
-        type: buttons
+        id: mfdumumy
+        type: button
         enabled: true
       -
-        id: mf8e41y5
-        type: buttons
+        id: mfdumz88
+        type: button
         enabled: true
       -
-        id: mf8e435w
-        type: buttons
+        id: mfdun05k
+        type: button
         enabled: true
-    type: nav_buttons
+    type: navigation_buttons
     enabled: true
   -
-    id: mf8e4nvk
-    add_image_links: false
-    icon_before_title: false
-    add_text_links: true
-    text_links:
-      -
-        id: mf8e50ck
-        link:
-          open_in_new_tap: false
-        type: text_links
-        enabled: true
-    type: text_image
+    id: mfdun3tu
+    type: text_with_image
     enabled: true
   -
-    id: mf8e5h9o
-    add_image_links: false
-    icon_before_title: false
-    add_text_links: true
-    text_links:
-      -
-        id: mf8e5krh
-        link:
-          open_in_new_tap: false
-        type: text_links
-        enabled: true
-    type: text_image
-    enabled: true
-    direction: image-right
-  -
-    id: mf8e5ovr
-    add_image_links: false
-    icon_before_title: false
-    add_text_links: true
-    text_links:
-      -
-        id: mf8e5so4
-        link:
-          open_in_new_tap: false
-        type: text_links
-        enabled: true
-    type: text_image
+    id: mfdun7ct
+    type: text_with_image
     enabled: true
   -
-    id: mf8eim9c
-    link:
-      open_in_new_tap: false
-    type: information_card
+    id: mfduna9g
+    type: text_with_image
+    enabled: true
+  -
+    id: mfdunv1d
+    type: find_center
     enabled: true
 ---

@@ -1,0 +1,36 @@
+title: 'Find Us'
+fields:
+  -
+    handle: find_us
+    field:
+      type: group
+      display: 'Find Us'
+      hide_display: true
+      fields:
+        -
+          handle: section_image
+          field:
+            container: assets
+            type: assets
+            display: 'Section Image'
+        -
+          handle: section_title
+          field:
+            type: text
+            display: 'Section Title'
+        -
+          handle: section_description
+          field:
+            buttons:
+              - h2
+              - h3
+              - bold
+              - italic
+              - unorderedlist
+              - orderedlist
+              - h1
+            remove_empty_nodes: false
+            type: bard
+            display: 'Section Description'
+        -
+          import: button

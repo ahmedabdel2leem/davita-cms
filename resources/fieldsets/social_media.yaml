@@ -1,0 +1,32 @@
+title: 'social media'
+fields:
+  -
+    handle: socials
+    field:
+      type: group
+      display: socials
+      fields:
+        -
+          handle: social_item
+          field:
+            type: replicator
+            display: 'social item'
+            hide_display: true
+            sets:
+              new_set_group:
+                display: 'New Set Group'
+                sets:
+                  social_item:
+                    display: 'social item'
+                    fields:
+                      -
+                        handle: item_url
+                        field:
+                          type: text
+                          display: 'item url'
+                      -
+                        handle: item_icon
+                        field:
+                          container: assets
+                          type: assets
+                          display: 'item icon'

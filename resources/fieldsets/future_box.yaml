@@ -1,0 +1,40 @@
+title: 'Future Box'
+fields:
+  -
+    handle: futture_box
+    field:
+      type: group
+      display: 'Futture Box'
+      fields:
+        -
+          handle: border_color
+          field:
+            swatches:
+              - blue
+              - green
+            allow_any: false
+            type: color
+            display: 'Border Color'
+            width: 50
+        -
+          handle: card_background_color
+          field:
+            swatches:
+              - green
+              - blue
+            allow_any: false
+            type: color
+            display: 'Card Background Color'
+            width: 50
+        -
+          handle: card_title
+          field:
+            type: text
+            display: 'Card Title'
+        -
+          handle: card_description
+          field:
+            type: textarea
+            display: 'Card Description'
+        -
+          import: button

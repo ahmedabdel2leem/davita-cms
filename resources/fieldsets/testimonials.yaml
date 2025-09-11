@@ -1,0 +1,16 @@
+title: Testimonials
+fields:
+  -
+    handle: slide_items
+    field:
+      type: replicator
+      display: Slides
+      sets:
+        new_set_group:
+          display: 'New Set Group'
+          sets:
+            slides:
+              display: Slide
+              fields:
+                -
+                  import: slide_item

@@ -1,0 +1,136 @@
+title: 'global general components'
+fields:
+  -
+    handle: components
+    field:
+      type: replicator
+      display: Components
+      collapse: true
+      sets:
+        home:
+          display: Home
+          sets:
+            home_banner:
+              display: 'Home Banner'
+              fields:
+                -
+                  import: home_banner
+            statstics:
+              display: Statstics
+              fields:
+                -
+                  import: statstics
+            care_options:
+              display: 'Care Options'
+              fields:
+                -
+                  import: care_options
+            kidney_disease:
+              display: 'Kidney Disease'
+              fields:
+                -
+                  import: kidney_disease
+            future_box:
+              display: 'Future Box'
+              fields:
+                -
+                  import: future_box
+            holiday_dialysis:
+              display: 'Holiday Dialysis'
+              fields:
+                -
+                  import: holiday_dialysis
+            testimonials:
+              display: Testimonials
+              fields:
+                -
+                  import: testimonials
+            find_us:
+              display: 'Find Us'
+              fields:
+                -
+                  import: find_us
+        about_us:
+          display: 'About Us'
+          sets:
+            intro:
+              display: Intro
+              fields:
+                -
+                  import: intro_no_link
+            vision_and_mission:
+              display: 'Vision And Mission'
+              fields:
+                -
+                  import: vision_and_mission
+            davita_way:
+              display: 'Davita Way'
+              fields:
+                -
+                  import: intro_no_link
+            our_cores:
+              display: 'Our Cores'
+              fields:
+                -
+                  import: our_cores
+            trilogy_of_care:
+              display: 'Trilogy of care'
+              fields:
+                -
+                  import: intro_no_link
+            our_leadership_team:
+              display: 'Our Leadership Team'
+              fields:
+                -
+                  import: our_leadership_team
+            leaders_in_clinical_quality:
+              display: 'Leaders in Clinical Quality'
+              fields:
+                -
+                  import: intro_no_link
+            our_commitment:
+              display: 'Our Commitment'
+              fields:
+                -
+                  import: our_commitment
+        treatment_options:
+          display: 'Treatment Options'
+          sets:
+            navigation_buttons:
+              display: 'Navigation Buttons'
+              fields:
+                -
+                  import: navigation_buttons
+            text_with_image:
+              display: 'Text With Image'
+              fields:
+                -
+                  import: text_with_inline_image
+            find_a_dialysis_center:
+              display: 'Find a Dialysis Center'
+              fields:
+                -
+                  import: find_center_block
+        globals:
+          display: Globals
+          sets:
+            banner:
+              display: Banner
+              fields:
+                -
+                  import: home_banner
+            find_center:
+              display: 'Find Center'
+              fields:
+                -
+                  import: find_center_block
+            terms:
+              display: Terms
+              fields:
+                -
+                  import: terms
+            boxed_form:
+              display: 'Boxed Form'
+              fields:
+                -
+                  import: contact_us

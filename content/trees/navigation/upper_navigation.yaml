@@ -1,0 +1,24 @@
+tree:
+  -
+    id: c1a894eb-4fb8-4ded-9959-8259599dac99
+    title: 'Join Our Team'
+    url: 'https://external-link.com'
+    data:
+      external: true
+  -
+    id: 8331b350-07cd-4727-83e4-3059cf725d1c
+    title: Davita.com
+    url: 'https://Davita.com'
+    data:
+      external: true
+  -
+    id: 8118c030-9a3e-438a-8e2a-53ab0644bcda
+    title: Languge
+    data:
+      external: false
+  -
+    id: b05594d5-397c-471d-aafc-723065b108bc
+    title: 'Find A center'
+    url: /find-center
+    data:
+      is_button: true

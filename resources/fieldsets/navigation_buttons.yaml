@@ -1,0 +1,58 @@
+title: 'Navigation Buttons'
+fields:
+  -
+    handle: buttons
+    field:
+      type: replicator
+      display: Buttons
+      sets:
+        new_set_group:
+          display: 'New Set Group'
+          sets:
+            button:
+              display: Button
+              fields:
+                -
+                  handle: button
+                  field:
+                    type: group
+                    display: Button
+                    hide_display: true
+                    fields:
+                      -
+                        handle: link_url
+                        field:
+                          type: link
+                          display: Url
+                -
+                  handle: background_color
+                  field:
+                    swatches:
+                      - white
+                      - blue
+                      - yellow
+                    allow_any: false
+                    type: color
+                    display: 'Background Color'
+                    instructions: 'background color for button when not active'
+                -
+                  handle: button_color
+                  field:
+                    swatches:
+                      - blue
+                      - white
+                      - yellow
+                    allow_any: false
+                    type: color
+                    display: 'Button Color'
+                    instructions: 'color for the text'
+                -
+                  handle: active_background_color
+                  field:
+                    swatches:
+                      - blue
+                      - white
+                      - yellow
+                    allow_any: false
+                    type: color
+                    display: 'Active Background Color'

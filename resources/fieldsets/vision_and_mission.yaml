@@ -1,0 +1,59 @@
+title: 'Vision And mission'
+fields:
+  -
+    handle: section_title
+    field:
+      type: text
+      display: 'Section Title'
+  -
+    handle: visions
+    field:
+      mode: stacked
+      type: grid
+      display: Visions
+      fields:
+        -
+          handle: vision
+          field:
+            type: group
+            display: Vision
+            fields:
+              -
+                handle: background_color
+                field:
+                  swatches:
+                    - black
+                    - blue
+                    - green
+                  allow_any: false
+                  type: color
+                  display: 'Background Color'
+                  width: 50
+              -
+                handle: border_color
+                field:
+                  swatches:
+                    - black
+                    - blue
+                    - green
+                  allow_any: false
+                  type: color
+                  display: 'Border Color'
+                  width: 50
+              -
+                handle: icon
+                field:
+                  max_files: 1
+                  container: assets
+                  type: assets
+                  display: Icon
+              -
+                handle: title
+                field:
+                  type: text
+                  display: Title
+              -
+                handle: description
+                field:
+                  type: textarea
+                  display: Description

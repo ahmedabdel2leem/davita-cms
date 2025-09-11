@@ -1,0 +1,64 @@
+title: 'Borderd Card'
+fields:
+  -
+    handle: card
+    field:
+      type: replicator
+      display: cards
+      sets:
+        new_set_group:
+          display: 'New Set Group'
+          sets:
+            card:
+              display: card
+              fields:
+                -
+                  handle: border_color
+                  field:
+                    type: color
+                    display: 'Border Color'
+                    swatches:
+                      - orange
+                      - yellow
+                      - black
+                      - blue
+                      - pink
+                    allow_any: false
+                -
+                  handle: card_image
+                  field:
+                    max_files: 1
+                    container: assets
+                    type: assets
+                    display: 'Card Image'
+                -
+                  handle: card_title
+                  field:
+                    type: text
+                    display: 'Card Title'
+                -
+                  handle: card_description
+                  field:
+                    type: textarea
+                    display: 'Card Description'
+                -
+                  handle: link
+                  field:
+                    type: group
+                    display: Link
+                    fields:
+                      -
+                        handle: link_url
+                        field:
+                          type: link
+                          display: 'Link Url'
+                      -
+                        handle: link_color
+                        field:
+                          swatches:
+                            - blue
+                            - black
+                            - green
+                          allow_any: false
+                          type: color
+                          display: 'Link Color'

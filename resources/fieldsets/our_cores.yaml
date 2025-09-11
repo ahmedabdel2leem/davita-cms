@@ -1,0 +1,15 @@
+title: 'Our Cores'
+fields:
+  -
+    handle: section_title
+    field:
+      type: text
+      display: 'Section Title'
+  -
+    handle: background_image
+    field:
+      container: assets
+      type: assets
+      display: 'Background Image'
+  -
+    import: core_card

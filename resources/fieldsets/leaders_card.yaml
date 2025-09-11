@@ -1,0 +1,44 @@
+title: 'Leaders Card'
+fields:
+  -
+    handle: leader
+    field:
+      type: grid
+      display: Leaders
+      mode: stacked
+      max_rows: 2
+      add_row: 'Add Leader'
+      fields:
+        -
+          handle: leader_image
+          field:
+            max_files: 1
+            container: assets
+            type: assets
+            display: 'Leader Image'
+        -
+          handle: leader_name
+          field:
+            type: text
+            display: 'Leader Name'
+        -
+          handle: leader_position
+          field:
+            type: text
+            display: 'Leader Position'
+        -
+          handle: link
+          field:
+            type: group
+            display: Link
+            fields:
+              -
+                handle: link_url
+                field:
+                  type: link
+                  display: 'Link Url'
+              -
+                handle: link_text
+                field:
+                  type: text
+                  display: 'Link Text'

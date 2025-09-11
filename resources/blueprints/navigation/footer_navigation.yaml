@@ -1,0 +1,42 @@
+tabs:
+  main:
+    display: Main
+    sections:
+      -
+        fields:
+          -
+            handle: is_external
+            field:
+              type: toggle
+              display: 'is external'
+      -
+        display: 'social media'
+        fields:
+          -
+            handle: footer_logo
+            field:
+              container: assets
+              type: assets
+              display: 'Footer logo'
+          -
+            import: social_media
+          -
+            handle: rights
+            field:
+              type: text
+              display: rights
+          -
+            handle: privacy
+            field:
+              type: section
+              display: privacy
+          -
+            handle: privacy_title
+            field:
+              type: text
+              display: 'privacy title'
+          -
+            handle: privacy_description
+            field:
+              type: textarea
+              display: 'privacy description'

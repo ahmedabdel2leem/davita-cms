@@ -1,0 +1,26 @@
+title: statstics
+fields:
+  -
+    handle: statstics
+    field:
+      max_rows: 4
+      type: grid
+      display: statstics
+      hide_display: true
+      fields:
+        -
+          handle: icon
+          field:
+            container: assets
+            type: assets
+            display: icon
+        -
+          handle: number
+          field:
+            type: text
+            display: number
+        -
+          handle: description
+          field:
+            type: text
+            display: description

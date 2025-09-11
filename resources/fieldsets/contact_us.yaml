@@ -1,0 +1,53 @@
+title: 'Contact Us'
+fields:
+  -
+    handle: title
+    field:
+      type: text
+      display: Title
+  -
+    handle: description
+    field:
+      type: textarea
+      display: Description
+  -
+    handle: form_box
+    field:
+      type: grid
+      display: 'Form Box'
+      fields:
+        -
+          handle: box
+          field:
+            type: group
+            display: Box
+            fields:
+              -
+                handle: title
+                field:
+                  type: text
+                  display: Title
+              -
+                handle: background_colo
+                field:
+                  swatches:
+                    - gray
+                    - black
+                  allow_any: false
+                  type: color
+                  display: 'Background Color'
+              -
+                handle: sub_title
+                field:
+                  type: text
+                  display: 'Sub Title'
+              -
+                handle: loaction
+                field:
+                  type: text
+                  display: Loaction
+  -
+    handle: form_title
+    field:
+      type: text
+      display: 'Form Title'

@@ -1,0 +1,14 @@
+tabs:
+  main:
+    display: Main
+    sections:
+      -
+        fields:
+          -
+            import: social_media
+          -
+            import: social_media
+          -
+            import: social_media
+          -
+            import: social_media

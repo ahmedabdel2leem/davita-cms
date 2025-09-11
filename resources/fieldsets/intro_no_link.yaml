@@ -1,0 +1,49 @@
+title: 'Intro No Link'
+fields:
+  -
+    handle: vairants
+    field:
+      options:
+        -
+          key: Viarint1
+          value: 'Title Without Icon'
+        -
+          key: Viarint2
+          value: 'Title With Icon'
+      default: Viarint1
+      type: button_group
+      display: Vairants
+  -
+    handle: image
+    field:
+      container: assets
+      type: assets
+      display: Image
+  -
+    handle: title
+    field:
+      type: text
+      display: Title
+  -
+    handle: title_icon
+    field:
+      container: assets
+      type: assets
+      display: 'Title Icon'
+      if:
+        vairants: 'equals Viarint2'
+  -
+    handle: description
+    field:
+      buttons:
+        - h2
+        - h3
+        - bold
+        - italic
+        - unorderedlist
+        - orderedlist
+        - quote
+        - anchor
+      remove_empty_nodes: false
+      type: bard
+      display: Description

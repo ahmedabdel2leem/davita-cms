@@ -1,0 +1,52 @@
+title: 'Core Card'
+fields:
+  -
+    handle: card
+    field:
+      type: replicator
+      display: Cards
+      sets:
+        new_set_group:
+          display: 'New Set Group'
+          sets:
+            card:
+              display: Card
+              fields:
+                -
+                  handle: header_background_color
+                  field:
+                    swatches:
+                      - pink
+                      - black
+                      - blue
+                      - red
+                      - green
+                    allow_any: false
+                    type: color
+                    display: 'Header Background Color'
+                    instructions: 'the title background color'
+                    width: 50
+                -
+                  handle: card_title
+                  field:
+                    type: text
+                    display: 'Card Title'
+                    width: 50
+                -
+                  handle: content_background_color
+                  field:
+                    type: color
+                    display: 'Content Background Color'
+                    width: 50
+                    swatches:
+                      - yellow
+                      - green
+                      - red
+                      - 'rgb(100, 21, 128); z-index: 999;'
+                    allow_any: false
+                -
+                  handle: card_content
+                  field:
+                    type: text
+                    display: 'Card Content'
+                    width: 50

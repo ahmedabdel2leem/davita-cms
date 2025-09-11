@@ -1,0 +1,62 @@
+title: 'Commitment Card'
+fields:
+  -
+    handle: cards
+    field:
+      type: replicator
+      display: Cards
+      sets:
+        new_set_group:
+          display: 'New Set Group'
+          sets:
+            card:
+              display: Card
+              fields:
+                -
+                  handle: card_header
+                  field:
+                    type: section
+                    display: 'Card Header'
+                -
+                  handle: card_icon
+                  field:
+                    max_files: 1
+                    container: assets
+                    type: assets
+                    display: 'Card Icon'
+                -
+                  handle: background_color
+                  field:
+                    swatches:
+                      - green
+                      - blue
+                      - 'rgb(16, 127, 147)'
+                    allow_any: false
+                    type: color
+                    display: 'Background Color'
+                -
+                  handle: card_body
+                  field:
+                    type: section
+                    display: 'Card Body'
+                -
+                  handle: card_title
+                  field:
+                    type: text
+                    display: 'Card Title'
+                -
+                  handle: link
+                  field:
+                    type: group
+                    display: Link
+                    fields:
+                      -
+                        handle: link_url
+                        field:
+                          type: link
+                          display: 'Link Url'
+                      -
+                        handle: link_text
+                        field:
+                          type: text
+                          display: 'Link Text'

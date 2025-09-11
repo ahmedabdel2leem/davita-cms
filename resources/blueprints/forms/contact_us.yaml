@@ -1,0 +1,51 @@
+tabs:
+  main:
+    display: Main
+    sections:
+      -
+        fields:
+          -
+            handle: question_type
+            field:
+              options:
+                -
+                  key: val1
+                  value: 'General Inquiry'
+                -
+                  key: val2
+                  value: 'In-Center Hemodialysis'
+                -
+                  key: val3
+                  value: 'Home Dialysis Program'
+                -
+                  key: val4
+                  value: 'Holiday Dialysis'
+              type: select
+              display: 'Question Type'
+          -
+            handle: phone_number
+            field:
+              type: text
+              display: 'Phone Number'
+              width: 50
+          -
+            handle: email
+            field:
+              type: text
+              display: Email
+              width: 50
+          -
+            handle: full_name
+            field:
+              type: text
+              display: 'Full Name'
+          -
+            handle: subject
+            field:
+              type: text
+              display: Subject
+          -
+            handle: your_message
+            field:
+              type: textarea
+              display: 'Your Message'

@@ -1,0 +1,9 @@
+title: 'Care Options'
+fields:
+  -
+    handle: section_title
+    field:
+      type: text
+      display: 'Section Title'
+  -
+    import: borderd_card

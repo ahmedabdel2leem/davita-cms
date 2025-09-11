@@ -1,0 +1,27 @@
+title: 'Text With Inline Image'
+fields:
+  -
+    handle: text_and_image_group
+    field:
+      type: group
+      display: 'Text And Image Group'
+      hide_display: true
+      fields:
+        -
+          handle: image
+          field:
+            container: assets
+            type: assets
+            display: Image
+        -
+          handle: section_title
+          field:
+            type: text
+            display: 'Section Title'
+        -
+          handle: section_description
+          field:
+            type: textarea
+            display: 'Section Description'
+        -
+          import: button

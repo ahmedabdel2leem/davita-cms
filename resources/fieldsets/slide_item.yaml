@@ -1,0 +1,32 @@
+title: 'Slide Item'
+fields:
+  -
+    handle: slide_item
+    field:
+      type: group
+      display: 'Slide Item'
+      hide_display: true
+      fields:
+        -
+          handle: image
+          field:
+            container: assets
+            type: assets
+            display: 'Slide Image'
+        -
+          handle: slide_title
+          field:
+            type: text
+            display: 'Slide Title'
+            width: 50
+        -
+          handle: slide_sub_title
+          field:
+            type: text
+            display: 'Slide Sub Title'
+            width: 50
+        -
+          handle: slide_description
+          field:
+            type: textarea
+            display: 'Slide Description'

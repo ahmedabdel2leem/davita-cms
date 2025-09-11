@@ -1,0 +1,42 @@
+title: Button
+fields:
+  -
+    handle: button
+    field:
+      type: group
+      display: Button
+      fields:
+        -
+          handle: button_color
+          field:
+            type: color
+            display: 'Button Color'
+            width: 50
+            swatches:
+              - black
+              - blue
+              - yellow
+              - green
+            allow_any: false
+        -
+          handle: button_background_color
+          field:
+            type: color
+            display: 'Button Background Color'
+            width: 50
+            swatches:
+              - black
+              - blue
+              - green
+              - yellow
+            allow_any: false
+        -
+          handle: button_url
+          field:
+            type: link
+            display: 'Button Url'
+        -
+          handle: button_text
+          field:
+            type: text
+            display: 'Button Text'

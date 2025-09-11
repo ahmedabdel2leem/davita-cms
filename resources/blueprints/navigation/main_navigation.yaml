@@ -1,0 +1,16 @@
+tabs:
+  main:
+    display: Main
+    sections:
+      -
+        fields:
+          -
+            handle: url
+            field:
+              type: text
+              display: Url
+          -
+            handle: is_external
+            field:
+              type: toggle
+              display: 'is external'

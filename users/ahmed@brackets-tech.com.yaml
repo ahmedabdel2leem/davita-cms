@@ -2,3 +2,13 @@ name: ahmed
 super: true
 id: 920a4be9-d845-49a6-a68b-ad5ed2b782b8
 password_hash: $2y$12$jkCaZzWmH1kJedBFt0aqzONviaRByyMKSbsAx/2/bg6bPQYxql7s6
+preferences:
+  forms:
+    contact_us:
+      columns:
+        - email
+        - full_name
+        - phone_number
+        - question_type
+        - subject
+        - your_message

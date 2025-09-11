@@ -1,0 +1,20 @@
+title: 'social media'
+data:
+  socials:
+    social_item:
+      -
+        id: mf9hcwji
+        type: social_item
+        enabled: true
+      -
+        id: mf9hcxn8
+        type: social_item
+        enabled: true
+      -
+        id: mf9hcyii
+        type: social_item
+        enabled: true
+      -
+        id: mf9hczm6
+        type: social_item
+        enabled: true

@@ -1,0 +1,45 @@
+title: 'Find Center Block'
+fields:
+  -
+    handle: find_center
+    field:
+      type: replicator
+      display: 'Find Center'
+      sets:
+        new_set_group:
+          display: 'New Set Group'
+          sets:
+            find_center:
+              display: 'Find Center'
+              fields:
+                -
+                  handle: border_color
+                  field:
+                    swatches:
+                      - Blue
+                      - Green
+                    allow_any: false
+                    type: color
+                    display: 'Border Color'
+                    instructions: 'Top Border Color'
+                -
+                  handle: background_color
+                  field:
+                    swatches:
+                      - blue
+                      - green
+                    allow_any: false
+                    type: color
+                    display: 'Background Color'
+                -
+                  handle: title
+                  field:
+                    type: text
+                    display: Title
+                -
+                  handle: description
+                  field:
+                    type: textarea
+                    display: Description
+                -
+                  import: button
