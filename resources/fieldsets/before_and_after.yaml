@@ -1,0 +1,44 @@
+title: 'Before And After'
+fields:
+  -
+    handle: title
+    field:
+      type: text
+      display: Title
+  -
+    handle: description
+    field:
+      type: textarea
+      display: Description
+  -
+    handle: images
+    field:
+      type: replicator
+      display: Images
+      sets:
+        new_set_group:
+          display: 'New Set Group'
+          sets:
+            images:
+              display: Images
+              fields:
+                -
+                  handle: before_and_after_group
+                  field:
+                    type: group
+                    display: 'Before And After Group'
+                    fields:
+                      -
+                        handle: before_image
+                        field:
+                          max_files: 1
+                          container: assets
+                          type: assets
+                          display: 'Before Image'
+                      -
+                        handle: after_image
+                        field:
+                          container: assets
+                          type: assets
+                          display: 'After Image'
+                          max_files: 1

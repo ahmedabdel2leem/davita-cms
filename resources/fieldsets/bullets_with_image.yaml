@@ -1,0 +1,58 @@
+title: 'Bullets With Image'
+fields:
+  -
+    handle: title
+    field:
+      type: text
+      display: Title
+  -
+    handle: descrition
+    field:
+      buttons:
+        - h2
+        - h3
+        - bold
+        - italic
+        - unorderedlist
+        - orderedlist
+        - removeformat
+        - quote
+        - anchor
+      remove_empty_nodes: false
+      type: bard
+      display: Descrition
+  -
+    handle: bullets_title
+    field:
+      type: text
+      display: 'Bullets Title'
+  -
+    handle: bullets
+    field:
+      type: group
+      display: Bullets
+      fields:
+        -
+          handle: bullets
+          field:
+            default:
+              -
+                cells:
+                  - 'Treatment is administered by trained kidney care professionals.'
+                  - 'They enjoy social interactions with fellow dialysis patients and staff.'
+              -
+                cells:
+                  - 'Dialysis is only three times a week, leaving four free days.'
+                  - 'After talking with your nephrologist, you may determine that in-center hemodialysis is right for your lifestyle.'
+            max_rows: 4
+            max_columns: 2
+            type: table
+            display: bullets
+            hide_display: true
+  -
+    handle: image
+    field:
+      max_files: 1
+      container: assets
+      type: assets
+      display: Image

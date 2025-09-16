@@ -20,10 +20,15 @@ fields:
                     hide_display: true
                     fields:
                       -
-                        handle: link_url
+                        handle: button_url
                         field:
                           type: link
-                          display: Url
+                          display: 'Button Url'
+                      -
+                        handle: button_title
+                        field:
+                          type: text
+                          display: 'Button Title'
                 -
                   handle: background_color
                   field:
@@ -46,13 +51,12 @@ fields:
                     type: color
                     display: 'Button Color'
                     instructions: 'color for the text'
-                -
-                  handle: active_background_color
-                  field:
-                    swatches:
-                      - blue
-                      - white
-                      - yellow
-                    allow_any: false
-                    type: color
-                    display: 'Active Background Color'
+  -
+    handle: active_background_color
+    field:
+      type: color
+      display: 'Active Background Color'
+      swatches:
+        - yellow
+        - red
+      allow_any: false

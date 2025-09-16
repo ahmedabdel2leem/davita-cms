@@ -1,0 +1,37 @@
+title: 'Paretners And International Map'
+fields:
+  -
+    handle: section_title
+    field:
+      type: text
+      display: 'Section Title'
+  -
+    handle: section_description
+    field:
+      remove_empty_nodes: false
+      type: bard
+      display: 'Section Description'
+  -
+    handle: maps
+    field:
+      type: replicator
+      display: Maps
+      sets:
+        new_set_group:
+          display: 'New Set Group'
+          sets:
+            map:
+              display: Map
+              fields:
+                -
+                  handle: image
+                  field:
+                    max_files: 1
+                    container: assets
+                    type: assets
+                    display: Image
+                -
+                  handle: button_text
+                  field:
+                    type: text
+                    display: 'Button Text'

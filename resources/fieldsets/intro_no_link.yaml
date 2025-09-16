@@ -19,6 +19,7 @@ fields:
       container: assets
       type: assets
       display: Image
+      max_files: 1
   -
     handle: title
     field:
@@ -42,8 +43,8 @@ fields:
         - italic
         - unorderedlist
         - orderedlist
-        - quote
         - anchor
       remove_empty_nodes: false
       type: bard
       display: Description
+      placeholder: 'Section Description'

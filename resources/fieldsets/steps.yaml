@@ -1,0 +1,22 @@
+title: Steps
+fields:
+  -
+    handle: steps
+    field:
+      type: grid
+      display: Steps
+      fields:
+        -
+          handle: icon
+          field:
+            max_files: 1
+            container: assets
+            type: assets
+            display: Icon
+            validate:
+              - 'mimetypes:image/webp,image/svg+xml'
+        -
+          handle: title
+          field:
+            type: text
+            display: Title

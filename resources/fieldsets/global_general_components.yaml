@@ -29,6 +29,16 @@ fields:
               display: 'Kidney Disease'
               fields:
                 -
+                  handle: section_title
+                  field:
+                    type: text
+                    display: 'Section Title'
+                -
+                  handle: section_description
+                  field:
+                    type: textarea
+                    display: 'Section Description'
+                -
                   import: kidney_disease
             future_box:
               display: 'Future Box'
@@ -53,8 +63,8 @@ fields:
         about_us:
           display: 'About Us'
           sets:
-            intro:
-              display: Intro
+            about_intro:
+              display: 'About Intro'
               fields:
                 -
                   import: intro_no_link
@@ -134,3 +144,185 @@ fields:
               fields:
                 -
                   import: contact_us
+            base_banner:
+              display: 'Base Banner'
+              fields:
+                -
+                  import: base_banner
+        in_center_hemodialysis:
+          display: 'In-Center Hemodialysis'
+          sets:
+            how_does_in_center_hemodialysis_work:
+              display: 'How Does In-Center Hemodialysis Work?'
+              fields:
+                -
+                  import: text_image_without_button
+            comfort_in_every_session:
+              display: 'Comfort in Every Session'
+              fields:
+                -
+                  handle: title
+                  field:
+                    type: text
+                    display: Title
+                -
+                  handle: description
+                  field:
+                    buttons:
+                      - h2
+                      - h3
+                      - bold
+                      - italic
+                      - unorderedlist
+                      - orderedlist
+                      - removeformat
+                      - quote
+                      - anchor
+                    remove_empty_nodes: false
+                    type: bard
+                    display: Description
+                -
+                  handle: benefits
+                  field:
+                    type: text
+                    display: 'Bullets Title'
+                -
+                  handle: bullets
+                  field:
+                    default:
+                      -
+                        cells:
+                          - 'Treatment is administered by trained kidney care professionals.'
+                          - 'They enjoy social interactions with fellow dialysis patients and staff.'
+                      -
+                        cells:
+                          - 'Dialysis is only three times a week, leaving four free days.'
+                          - 'After talking with your nephrologist, you may determine that in-center hemodialysis is right for your lifestyle.'
+                    max_rows: 3
+                    max_columns: 2
+                    type: table
+                    display: Bullets
+                -
+                  handle: image
+                  field:
+                    max_files: 1
+                    container: assets
+                    type: assets
+                    display: Image
+            our_patient_journey:
+              display: 'Our Patient Journey'
+              fields:
+                -
+                  handle: section_title
+                  field:
+                    type: text
+                    display: 'Section Title'
+                -
+                  handle: section_description
+                  field:
+                    type: textarea
+                    display: 'Section Description'
+                -
+                  import: dialog
+            learn_more_about_your_kidneys:
+              display: 'learn More About your Kidneys'
+              fields:
+                -
+                  handle: section_title
+                  field:
+                    type: text
+                    display: 'Section Title'
+                -
+                  import: kidney_disease
+            find_and_contact:
+              display: 'Find And Contact'
+              fields:
+                -
+                  import: find_and_contact
+        home_dialysis:
+          display: 'Home Dialysis'
+          sets:
+            intro:
+              display: Intro
+              fields:
+                -
+                  import: bullets_with_image
+            your_home_your_choice:
+              display: 'Your Home, Your Choice'
+              fields:
+                -
+                  handle: section_title
+                  field:
+                    type: text
+                    display: 'Section Title'
+                -
+                  handle: your_home_your_choice_card
+                  field:
+                    type: replicator
+                    display: 'Your Home Your Choice Card'
+                    hide_display: true
+                    sets:
+                      new_set_group:
+                        display: 'New Set Group'
+                        sets:
+                          your_home_card:
+                            display: 'Your Home Card'
+                            fields:
+                              -
+                                import: bullets_with_image
+            home_hemodialysis:
+              display: 'Home Hemodialysis'
+              fields:
+                -
+                  import: bullets_with_image
+            which_treatment_may_be_best_for_you:
+              display: 'Which Treatment May Be Best for You?'
+              fields:
+                -
+                  import: compare_table
+            home_is_the_new_clinic:
+              display: 'Home is The New Clinic'
+              fields:
+                -
+                  import: before_and_after
+        holiday_dialysis:
+          display: 'Holiday Dialysis'
+          sets:
+            freedom_to_travel:
+              display: 'Freedom to Travel'
+              fields:
+                -
+                  import: bullets_with_image
+            steps_to_schedule_your_holiday_dialysis:
+              display: 'Steps to Schedule Your Holiday Dialysis'
+              fields:
+                -
+                  handle: section_title
+                  field:
+                    type: text
+                    display: 'Section Title'
+                -
+                  handle: section_description
+                  field:
+                    type: textarea
+                    display: 'Section Description'
+                -
+                  import: steps
+            dialysis_across_the_kingdom:
+              display: 'Dialysis Across the Kingdom'
+              fields:
+                -
+                  import: text_with_inline_image
+            davita_worldwide:
+              display: 'DaVita Worldwide'
+              fields:
+                -
+                  import: paretners_and_international_map
+        contact_us:
+          display: Contact-Us
+          sets:
+            contact_intro:
+              display: 'Contact Intro'
+              fields:
+                -
+                  import: intro_no_link

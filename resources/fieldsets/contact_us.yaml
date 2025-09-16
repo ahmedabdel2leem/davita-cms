@@ -51,3 +51,9 @@ fields:
     field:
       type: text
       display: 'Form Title'
+  -
+    handle: contact_us_form
+    field:
+      max_items: 1
+      type: form
+      display: Form

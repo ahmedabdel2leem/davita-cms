@@ -1,0 +1,26 @@
+title: 'Base Banner'
+fields:
+  -
+    handle: banner
+    field:
+      type: group
+      display: Banner
+      hide_display: true
+      fields:
+        -
+          handle: banner_image
+          field:
+            max_files: 1
+            container: assets
+            type: assets
+            display: 'Banner Image'
+        -
+          handle: banner_title
+          field:
+            type: text
+            display: 'Banner Title'
+        -
+          handle: banner_description
+          field:
+            type: textarea
+            display: 'Banner Description'

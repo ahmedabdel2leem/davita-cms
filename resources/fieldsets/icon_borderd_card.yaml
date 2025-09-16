@@ -1,56 +1,69 @@
 title: 'Icon Borderd Card'
 fields:
   -
-    handle: cards
+    handle: cards_replicator
     field:
       type: replicator
       display: Cards
       sets:
-        new_set_group:
-          display: 'New Set Group'
+        card_group:
+          display: 'Card Group'
           sets:
-            new_set:
-              display: 'New Set'
+            card:
+              display: card
               fields:
                 -
-                  handle: border_color
-                  field:
-                    type: color
-                    display: 'Border Color'
-                -
-                  handle: card_title
-                  field:
-                    type: text
-                    display: 'Card Title'
-                -
-                  handle: card_description
-                  field:
-                    type: textarea
-                    display: 'Card Description'
-                -
-                  handle: link
+                  handle: card
                   field:
                     type: group
-                    display: Link
+                    display: Card
                     fields:
                       -
-                        handle: link_color
+                        handle: border_color
                         field:
                           type: color
-                          display: 'Link Color'
+                          display: 'Border Color'
+                          swatches:
+                            - 'rgb(209, 14, 84)'
+                            - 'rgb(236, 127, 0)'
+                          allow_any: false
                       -
-                        handle: link_url
+                        handle: card_icon
                         field:
-                          type: link
-                          display: 'Link Url'
-                -
-                  handle: card_icon
-                  field:
-                    max_files: 1
-                    container: icons
-                    type: assets
-                    display: 'Card Icon'
-                    restrict: true
-                    allowed:
-                      - svg
-                      - gif
+                          max_files: 1
+                          container: assets
+                          type: assets
+                          display: 'Card Icon'
+                          validate:
+                            - 'mimetypes:image/webp,image/svg+xml'
+                      -
+                        handle: card_title
+                        field:
+                          type: text
+                          display: 'Card Title'
+                      -
+                        handle: card_description
+                        field:
+                          type: textarea
+                          display: 'Card Description'
+                      -
+                        handle: link
+                        field:
+                          type: group
+                          display: Link
+                          fields:
+                            -
+                              handle: link_color
+                              field:
+                                type: color
+                                display: 'Link Color'
+                                swatches:
+                                  - black
+                                  - white
+                                  - blue
+                                allow_any: false
+                            -
+                              handle: link_url
+                              field:
+                                type: link
+                                display: 'Link Url'

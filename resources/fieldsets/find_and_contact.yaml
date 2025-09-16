@@ -1,0 +1,54 @@
+title: 'Find And Contact'
+fields:
+  -
+    handle: find_and_contact_cards
+    field:
+      type: replicator
+      display: 'Find And Contact Cards'
+      sets:
+        new_set_group:
+          display: 'New Set Group'
+          sets:
+            card:
+              display: 'FIND AND CONTACT CARD'
+              fields:
+                -
+                  handle: card_header
+                  field:
+                    type: section
+                    display: 'Card Header'
+                -
+                  handle: header_background_color
+                  field:
+                    type: color
+                    display: 'Background Color'
+                    swatches:
+                      - 'rgb(0, 168, 227)'
+                      - 'rgb(0, 76, 127)'
+                    allow_any: false
+                -
+                  handle: card_title
+                  field:
+                    type: text
+                    display: 'Card Title'
+                -
+                  handle: card_body
+                  field:
+                    type: section
+                    display: 'Card Body'
+                -
+                  handle: background_color
+                  field:
+                    type: color
+                    display: 'Background Color'
+                    swatches:
+                      - 'rgb(0, 107, 171)'
+                      - 'rgb(41, 54, 99)'
+                    allow_any: false
+                -
+                  handle: content
+                  field:
+                    type: textarea
+                    display: Content
+                -
+                  import: button

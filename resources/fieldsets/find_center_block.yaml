@@ -9,37 +9,44 @@ fields:
         new_set_group:
           display: 'New Set Group'
           sets:
-            find_center:
-              display: 'Find Center'
+            center:
+              display: Center
               fields:
                 -
-                  handle: border_color
+                  handle: center
                   field:
-                    swatches:
-                      - Blue
-                      - Green
-                    allow_any: false
-                    type: color
-                    display: 'Border Color'
-                    instructions: 'Top Border Color'
-                -
-                  handle: background_color
-                  field:
-                    swatches:
-                      - blue
-                      - green
-                    allow_any: false
-                    type: color
-                    display: 'Background Color'
-                -
-                  handle: title
-                  field:
-                    type: text
-                    display: Title
-                -
-                  handle: description
-                  field:
-                    type: textarea
-                    display: Description
-                -
-                  import: button
+                    type: group
+                    display: Center
+                    hide_display: true
+                    fields:
+                      -
+                        handle: border_color
+                        field:
+                          swatches:
+                            - black
+                            - blue
+                          allow_any: false
+                          type: color
+                          display: 'Border Color'
+                          instructions: 'Top Border Color'
+                      -
+                        handle: background_color
+                        field:
+                          swatches:
+                            - blue
+                            - black
+                          allow_any: false
+                          type: color
+                          display: 'Background Color'
+                      -
+                        handle: title
+                        field:
+                          type: text
+                          display: Title
+                      -
+                        handle: description
+                        field:
+                          type: textarea
+                          display: Description
+                      -
+                        import: button

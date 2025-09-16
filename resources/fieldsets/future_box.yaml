@@ -7,6 +7,13 @@ fields:
       display: 'Futture Box'
       fields:
         -
+          handle: card_image
+          field:
+            max_files: 1
+            container: assets
+            type: assets
+            display: 'Card Image'
+        -
           handle: border_color
           field:
             swatches:

@@ -1,0 +1,17 @@
+title: 'Compare Table'
+fields:
+  -
+    handle: section_title
+    field:
+      type: text
+      display: 'Section Title'
+  -
+    handle: section_description
+    field:
+      type: textarea
+      display: 'Section Description'
+  -
+    handle: table
+    field:
+      type: table
+      display: Table

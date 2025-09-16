@@ -1,10 +1,10 @@
 title: 'Core Card'
 fields:
   -
-    handle: card
+    handle: core_cards
     field:
       type: replicator
-      display: Cards
+      display: 'Core Cards'
       sets:
         new_set_group:
           display: 'New Set Group'
